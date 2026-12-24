@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RPG Engine
 
-## Getting Started
+An AI-powered, persistent RPG engine supporting custom worlds, characters, attributes, game mechanics and autonomous NPCs.
 
-First, run the development server:
+## Tech Stack
+
+- Next.js
+- TypeScript
+- React
+- Tailwind CSS
+- MongoDB
+- Mongoose
+- Google Gemini API
+
+## Architecture
+
+The application follows a modular monolithic architecture.
+
+### Core Modules
+
+- **Character Engine:** Character creation, importing, attributes and character management.
+- **Campaign Engine:** Campaign configuration and world association.
+- **AI Layer:** Provider-independent AI integration and task orchestration.
+- **Database Layer:** Persistent storage and data access.
+- **User Module:** Authentication and user-specific data isolation.
+
+## Development Roadmap
+
+1. Project foundation and authentication.
+2. Character Engine.
+3. Character importing and AI-based stat mapping.
+4. Persistent world state.
+5. Memory and RAG.
+6. NPC behaviour and world simulation.
+7. Game Master and turn orchestration.
+
+## Development
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Copy `.env.example` to `.env.local` and configure the required credentials.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Never commit `.env.local` or other files containing secrets.
